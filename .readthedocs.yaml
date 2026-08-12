@@ -6,7 +6,8 @@
      rust: latest
    jobs:
      install:
-       - cargo install mdbook@0.5.4
+       - wget https://github.com/rust-lang/mdBook/releases/download/v0.5.4/mdbook-v0.5.4-x86_64-unknown-linux-musl.tar.gz
+       - tar xvf *.tar.gz
      build:
        html:
-         - mdbook build docs --dest-dir $READTHEDOCS_OUTPUT/html
+         - ./mdbook build docs --dest-dir $READTHEDOCS_OUTPUT/html

@@ -6,7 +6,7 @@
      rust: latest
    jobs:
      install:
-       - cargo install mdbook@0.4.4
+       - cargo install mdbook@0.5.4
      build:
        html:
          - mdbook build docs --dest-dir $READTHEDOCS_OUTPUT/html
